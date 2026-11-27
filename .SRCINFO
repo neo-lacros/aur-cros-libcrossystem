@@ -1,0 +1,27 @@
+pkgbase = cros-libcrossystem
+	pkgdesc = ChromiumOS crossystem library for reading system properties
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/libcrossystem
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = clang
+	makedepends = cros-common-mk
+	makedepends = git
+	makedepends = gn
+	makedepends = lld
+	makedepends = llvm
+	makedepends = compiler-rt
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = python
+	depends = cros-vboot-reference
+	depends = cros-libchrome
+	depends = cros-libbrillo
+	depends = gcc-libs
+	depends = glibc
+	options = !lto
+	source = platform2::git+https://chromium.googlesource.com/chromiumos/platform2.git#branch=main
+	sha256sums = SKIP
+
+pkgname = cros-libcrossystem
