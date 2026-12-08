@@ -56,6 +56,9 @@ prepare() {
 }
 
 build() {
+  # Some build images ship protobuf.pc and protobuf-lite.pc with a Conflicts
+  # rule for identical versions; the conflict is spurious here.
+  export PKG_CONFIG_IGNORE_CONFLICTS=1
   cd "${srcdir}/work"
   export CC=clang
   export CXX=clang++
